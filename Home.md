@@ -15,6 +15,8 @@ Deliverables:
 1. Style guide  
 2. Updated documentation files and embedded strings in the various source files  
 
+In particular, I just found out that start.c is listing a lot of long options that actually work but are not mentioned anywhere else. Both README.md and hebcal.1.in need to be updated.
+
 ### Command-line option handling
 Task: Make it automatic to keep the options list in README.md, hebcal.1.in and start.c consistent  
 Deliverables:  
