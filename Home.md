@@ -1,4 +1,4 @@
-# Focus of Ambrose’s fork
+## Focus of Ambrose’s fork
 
 The focus of this fork are the following:  
 * Consistency  
