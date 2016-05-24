@@ -1,5 +1,3 @@
-## Focus of Ambrose’s fork
-
 The focus of this fork are the following:  
 * Consistency  
   * Spelling – Is it sedra or sedrah? zemanim or zmanim?  
